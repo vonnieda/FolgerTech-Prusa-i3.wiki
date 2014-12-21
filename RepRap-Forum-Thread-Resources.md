@@ -1,13 +1,32 @@
 There is a thread on the RepRap forums for this printer that is chock full of useful information. Unfortunately the thread is very long and there is a lot to read through. In this page I call out specific resources and links from that thread that I found useful.
 
+Instructions and Documentation
+==============================
+
 The thread itself:
 http://forums.reprap.org/read.php?4,405576,page=1
 
 Folger Tech's Google Drive containing instructions and software:
 https://drive.google.com/folderview?id=0B9b1NbuMK524M1JFM0IyNm4xOHc&usp=drive_web
 
+Software Configuration
+======================
+
+dooms101's Configuration.h:
+http://forums.reprap.org/file.php?4,file=40542,filename=Configuration.h,download=1
+
+John from Folger Tech's recommendation for motor VREFs:
+"The larger bed motor I set it to 0.55V, the Z's are .35V, X is 0.33V, Extruder 0.35V. Thanks! John"
+
+
+Photos and Graphics
+===================
+
 Waltermixx's build photos:
 https://www.flickr.com/photos/66577016@N00/sets/72157647147240338/
+
+Printable Add-Ons
+=================
 
 Case for Full Graphic Display:
 http://www.thingiverse.com/thing:87250
@@ -15,14 +34,8 @@ http://www.thingiverse.com/thing:87250
 Legs for the Full Graphic Display Case:
 http://www.thingiverse.com/thing:432086
 
-dooms101's Configuration.h:
-http://forums.reprap.org/file.php?4,file=40542,filename=Configuration.h,download=1
-
 A cooling fan mount for the RAMPS 1.4:
 http://www.thingiverse.com/thing:145946
-
-John from Folger Tech's recommendation for motor vrefs:
-"The larger bed motor I set it to 0.55V, the Z's are .35V, X is 0.33V, Extruder 0.35V. Thanks! John"
 
 czmorris' spool holder and filament guide:
 http://www.thingiverse.com/thing:488577
@@ -33,3 +46,7 @@ http://www.thingiverse.com/thing:505658
 
 More RAMPS 1.4 fan mount options:
 http://www.thingiverse.com/thing:509184
+
+FAQ
+===
+
