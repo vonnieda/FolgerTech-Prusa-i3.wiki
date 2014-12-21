@@ -15,6 +15,9 @@ https://www.youtube.com/playlist?list=PLDJMid0lOOYnRCAdbFfzECor3EbqF8euw
 Tom's LCD Setup Video:
 https://www.youtube.com/watch?v=H3wj9l1hvVw&index=4&list=PLDJMid0lOOYnRCAdbFfzECor3EbqF8euw
 
+bubalettow's Build Videos:
+https://www.youtube.com/playlist?list=PLeMdlmlLkOdeoIw7B0-8DTWRjz8Nn1hnL
+
 
 Software Configuration
 ======================
@@ -54,6 +57,18 @@ http://www.thingiverse.com/thing:505658
 More RAMPS 1.4 fan mount options:
 http://www.thingiverse.com/thing:509184
 
+waltermixx's Auto Bed Leveling Servo Mount:
+http://www.thingiverse.com/thing:545911
+
+A calibration cube:
+http://www.thingiverse.com/thing:271736
+
 FAQ
 ===
+
+Setting Motor VREFs
+-------------------
+
+LCD Configuration
+-----------------
 
