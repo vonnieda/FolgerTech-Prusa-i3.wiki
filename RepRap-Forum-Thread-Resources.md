@@ -3,6 +3,9 @@ There is a thread on the RepRap forums for this printer that is chock full of us
 Instructions and Documentation
 ==============================
 
+MakerFront's In Depth Manuals - REQUIRED READING!:
+https://drive.google.com/folderview?id=0B_KUgGb2XPIXOEUzTXdORG02TXM&usp=sharing
+
 The thread itself:
 http://forums.reprap.org/read.php?4,405576,page=1
 
@@ -18,6 +21,8 @@ https://www.youtube.com/watch?v=H3wj9l1hvVw&index=4&list=PLDJMid0lOOYnRCAdbFfzEC
 bubalettow's Build Videos:
 https://www.youtube.com/playlist?list=PLeMdlmlLkOdeoIw7B0-8DTWRjz8Nn1hnL
 
+Dustin Corbin's Review of the Kit:
+https://www.youtube.com/watch?v=TvybnerQ-Lo
 
 Software Configuration
 ======================
@@ -44,6 +49,9 @@ http://www.thingiverse.com/thing:87250
 Legs for the Full Graphic Display Case:
 http://www.thingiverse.com/thing:432086
 
+Extended Y Axis End Stop:
+http://www.thingiverse.com/thing:520154
+
 A cooling fan mount for the RAMPS 1.4:
 http://www.thingiverse.com/thing:145946
 
@@ -69,6 +77,13 @@ FAQ
 Setting Motor VREFs
 -------------------
 
-LCD Configuration
------------------
+LCD Setup and Configuration
+---------------------------
 
+Extruder "Clicking"
+-------------------
+
+What are the extra bearings for?
+--------------------------------
+
+Nothing, really. You can use them in a spool holder if you want.
