@@ -12,6 +12,24 @@ https://www.flickr.com/photos/66577016@N00/sets/72157647147240338/
 Case for Full Graphic Display:
 http://www.thingiverse.com/thing:87250
 
-And legs for the Full Graphic Display:
+Legs for the Full Graphic Display Case:
 http://www.thingiverse.com/thing:432086
 
+dooms101's Configuration.h:
+http://forums.reprap.org/file.php?4,file=40542,filename=Configuration.h,download=1
+
+A cooling fan mount for the RAMPS 1.4:
+http://www.thingiverse.com/thing:145946
+
+John from Folger Tech's recommendation for motor vrefs:
+"The larger bed motor I set it to 0.55V, the Z's are .35V, X is 0.33V, Extruder 0.35V. Thanks! John"
+
+czmorris' spool holder and filament guide:
+http://www.thingiverse.com/thing:488577
+http://www.thingiverse.com/thing:488582
+
+waltermixx's stand for Full Graphic Display Case:
+http://www.thingiverse.com/thing:505658
+
+More RAMPS 1.4 fan mount options:
+http://www.thingiverse.com/thing:509184
