@@ -9,6 +9,13 @@ http://forums.reprap.org/read.php?4,405576,page=1
 Folger Tech's Google Drive containing instructions and software:
 https://drive.google.com/folderview?id=0B9b1NbuMK524M1JFM0IyNm4xOHc&usp=drive_web
 
+Tom's 3D Printing Guide Videos:
+https://www.youtube.com/playlist?list=PLDJMid0lOOYnRCAdbFfzECor3EbqF8euw
+
+Tom's LCD Setup Video:
+https://www.youtube.com/watch?v=H3wj9l1hvVw&index=4&list=PLDJMid0lOOYnRCAdbFfzECor3EbqF8euw
+
+
 Software Configuration
 ======================
 
