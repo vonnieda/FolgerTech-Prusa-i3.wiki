@@ -30,6 +30,12 @@ Software Configuration
 dooms101's Configuration.h:
 http://forums.reprap.org/file.php?4,file=40542,filename=Configuration.h,download=1
 
+Waltermixx's Slic3r_config_bundle.ini 
+http://forums.reprap.org/file.php?4,file=43273,filename=Slic3r_config_bundle.ini,download=1
+
+Waltermixx's Configuration.h (Y end stop is at the front of printer, and x stop is on the right, objects face backwards)
+http://forums.reprap.org/file.php?4,file=43274,filename=Configuration.h,download=1
+
 John from Folger Tech's recommendation for motor VREFs:
 "The larger bed motor I set it to 0.55V, the Z's are .35V, X is 0.33V, Extruder 0.35V. Thanks! John"
 
