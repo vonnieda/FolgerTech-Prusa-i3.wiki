@@ -77,6 +77,9 @@ http://www.thingiverse.com/thing:545911
 A calibration cube:
 http://www.thingiverse.com/thing:271736
 
+12v power supply cover w/ switch slot
+http://www.thingiverse.com/thing:40377
+
 FAQ
 ===
 
