@@ -58,6 +58,9 @@ http://www.thingiverse.com/thing:432086
 Extended Y Axis End Stop:
 http://www.thingiverse.com/thing:520154
 
+Y Belt Tensioner with internal nut retainer.
+http://forums.reprap.org/file.php?4,file=44214,filename=y_tensioner_with_internal_nut_retainer.stl,download=1
+
 A cooling fan mount for the RAMPS 1.4:
 http://www.thingiverse.com/thing:145946
 
