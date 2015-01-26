@@ -39,6 +39,9 @@ http://forums.reprap.org/file.php?4,file=43274,filename=Configuration.h,download
 John from Folger Tech's recommendation for motor VREFs:
 "The larger bed motor I set it to 0.55V, the Z's are .35V, X is 0.33V, Extruder 0.35V. Thanks! John"
 
+louspinuso's - Explaining homing and End Stop setup (must read)
+http://forums.reprap.org/read.php?4,405576,459583#msg-459583
+
 
 Photos and Graphics
 ===================
